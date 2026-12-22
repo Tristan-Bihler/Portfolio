@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /hiking/2025/08/22/hermitage-2025/
+---
+{% assign target = site.posts | where: "slug", "edinburgh-2026" | first %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ target.title }}</title>
+  <link rel="canonical" href="{{ target.url | relative_url }}">
+  <meta http-equiv="refresh" content="0; url={{ target.url | relative_url }}">
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <p>This post has moved: <a href="{{ target.url | relative_url }}">{{ target.title }}</a></p>
+</body>
+</html>
