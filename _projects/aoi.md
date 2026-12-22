@@ -1,8 +1,8 @@
 ---
 layout: project
-title: "Automatische Optische Inspektion (AOI)"
+title: "Automated Optical Inspection (AOI)"
 category: Embedded Systems
-description: "Eine selbst gebaute Maschine, die Leiterplatten automatisch mit einer Kamera prüft."
+description: "A machine I built that checks circuit boards automatically with a camera."
 tags: [Python, OpenCV, PyQt5, Firebase]
 date: 2026-05-01
 splash_image: /assets/images/projects/aoi.webp
@@ -11,14 +11,14 @@ github: https://github.com/Tristan-Bihler/Feintechnikschule_Gesellenstueck_AOI
 
 <div class="travel-gallery">
   <figure>
-    <img src="{{ '/assets/images/projects/aoi.webp' | relative_url }}" alt="AOI Maschine mit Touchscreen, Not-Aus und roter Ringbeleuchtung">
-    <figcaption>Diese Maschine habe ich selbst entwickelt, um bestückte Leiterplatten automatisch auf Fehler zu prüfen.</figcaption>
+    <img src="{{ '/assets/images/projects/aoi.webp' | relative_url }}" alt="AOI machine with touchscreen, emergency stop and red ring light">
+    <figcaption>I built this machine to check assembled circuit boards for faults.</figcaption>
   </figure>
 </div>
 
 
-Eine Kamera mit roter Ringbeleuchtung nimmt die Platine auf, und die Software vergleicht das Bild mit einer Referenz.
+A camera with a red ring light takes a picture of the board, and the software compares it to a reference.
 
-Eine Prüfung dauert unter 5 Sekunden und erkennt über 97 % der definierten Fehler.
+A check takes less than 5 seconds and finds over 97% of the defined faults.
 
-Dabei habe ich gelernt, wie man Mechanik, Kamera, Antrieb und Bedienoberfläche zu einem System verbindet.
+It taught me how to bring mechanics, camera, motors and user interface together in one system.

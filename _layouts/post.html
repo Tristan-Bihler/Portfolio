@@ -6,7 +6,7 @@ layout: default
   <div class="hero-short-content">
     <p class="label">{{ page.category | default: 'Blog' }}</p>
     <h1 class="hero-title">{{ page.title }}</h1>
-    <p class="hero-subtitle">{{ page.date | date: "%B %-d, %Y" }}</p>
+    <p class="hero-subtitle">{% if page.date_text %}{{ page.date_text }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</p>
   </div>
 </section>
 
