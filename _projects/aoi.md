@@ -1,42 +1,24 @@
 ---
 layout: project
-title: "AOI – Automatische Optische Inspektion"
+title: "Automatische Optische Inspektion (AOI)"
 category: Embedded Systems
-description: "Eigenentwickelte AOI-Maschine zur automatischen Sichtkontrolle von Leiterplatten — mit Kamera, LED-Beleuchtung, Achsantrieb und Touchscreen-Steuerung."
+description: "Eine selbst gebaute Maschine, die Leiterplatten automatisch mit einer Kamera prüft."
 tags: [Python, OpenCV, PyQt5, Firebase]
 date: 2026-05-01
 splash_image: /assets/images/projects/aoi.webp
 github: https://github.com/Tristan-Bihler/Feintechnikschule_Gesellenstueck_AOI
 ---
- 
-![AOI-Maschine]({{ '/assets/images/projects/aoi.webp' | relative_url }})
 
-## Überblick
+<div class="travel-gallery">
+  <figure>
+    <img src="{{ '/assets/images/projects/aoi.webp' | relative_url }}" alt="AOI Maschine mit Touchscreen, Not-Aus und roter Ringbeleuchtung">
+    <figcaption>Diese Maschine habe ich selbst entwickelt, um bestückte Leiterplatten automatisch auf Fehler zu prüfen.</figcaption>
+  </figure>
+</div>
 
-Die AOI-Maschine (Automatische Optische Inspektion) ist eine vollständige Eigenentwicklung zur Qualitätskontrolle von bestückten Leiterplatten. Das System erfasst hochauflösende Bilder des Prüflings, vergleicht diese mit einem Referenzdatensatz und markiert Abweichungen automatisch.
 
-## Aufbau
+Eine Kamera mit roter Ringbeleuchtung nimmt die Platine auf, und die Software vergleicht das Bild mit einer Referenz.
 
-Das Gehäuse besteht aus Aluminiumprofilen und Acrylglasscheiben. Im Inneren befinden sich zwei Ebenen: die obere Einheit beherbergt die Steuerelektronik und einen Touchscreen-PC, die untere Einheit enthält den Inspektionsbereich mit Kamera und Beleuchtung.
+Eine Prüfung dauert unter 5 Sekunden und erkennt über 97 % der definierten Fehler.
 
-- Kamera mit Telezentrikobjektiv für verzerrungsfreie Aufnahmen
-- LED-Ringbeleuchtung in Rot für optimalen Kontrast
-- X-Y-Linearachse zur reproduzierbaren Positionierung der Platine
-- Touchscreen-Bedienoberfläche mit Start/Stop-Steuerung und Live-Anzeige
-- Not-Aus-Taster nach Sicherheitsnorm
-
-## Steuerung & Software
-
-Die Steuerungssoftware läuft auf einem eingebetteten PC und kommuniziert über Schnittstellen mit den Achsmotoren und der Kamera. Die Bedienoberfläche zeigt den aktuellen Status, Prüfergebnisse und Statistiken in Echtzeit an.
-
-## Ergebnisse
-
-- Taktzeit unter 5 Sekunden pro Platine
-- Erkennungsrate über 97 % bei definierten Fehlerklassen
-- Reproduzierbare Positioniergenauigkeit durch Linearachse
-
-## Was ich gelernt habe
-
-- Mechanischer Aufbau eines Prüfautomaten von Grund auf
-- Integration von Kamera, Beleuchtung und Antrieb in einem Gesamtsystem
-- Entwicklung einer praxistauglichen Bedienoberfläche für industrielle Anwendungen
+Dabei habe ich gelernt, wie man Mechanik, Kamera, Antrieb und Bedienoberfläche zu einem System verbindet.
