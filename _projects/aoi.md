@@ -5,11 +5,11 @@ category: Embedded Systems
 description: "Eigenentwickelte AOI-Maschine zur automatischen Sichtkontrolle von Leiterplatten — mit Kamera, LED-Beleuchtung, Achsantrieb und Touchscreen-Steuerung."
 tags: [Python, OpenCV, PyQt5, Firebase]
 date: 2026-05-01
-splash_image: /assets/images/projects/aoi.jpg
+splash_image: /assets/images/projects/aoi.webp
 github: https://github.com/Tristan-Bihler/Feintechnikschule_Gesellenstueck_AOI
 ---
  
-![AOI-Maschine]({{ '/assets/images/projects/aoi.jpg' | relative_url }})
+![AOI-Maschine]({{ '/assets/images/projects/aoi.webp' | relative_url }})
 
 ## Überblick
 

@@ -1,5 +1,5 @@
 ---
 layout: home
 title: Home
-splash_image: /assets/images/splash.jpg
+splash_image: /assets/images/splash.webp
 ---
