@@ -379,6 +379,9 @@
     display: block;
     border-radius: 4px;
   }
+
+  figure { margin: 0; }
+  figcaption { margin-top: 8px; font-size: 15px; line-height: 1.5; }
 }
 
 // ─── Post Nav ─────────────────────────────────────────
