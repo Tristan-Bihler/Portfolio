@@ -8,7 +8,7 @@ permalink: /search.json
     "title": {{ post.title | jsonify }},
     "url": {{ post.url | relative_url | jsonify }},
     "type": "Blog",
-    "date": {{ post.date | date: "%B %Y" | jsonify }},
+    "date": {% if post.date_text %}{{ post.date_text | jsonify }}{% else %}{{ post.date | date: "%B %Y" | jsonify }}{% endif %},
     "category": {{ post.category | jsonify }},
     "text": {{ post.content | strip_html | normalize_whitespace | truncate: 1600 | jsonify }}
   },

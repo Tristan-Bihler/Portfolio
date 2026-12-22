@@ -2,7 +2,7 @@
 layout: project
 title: "Mensch Ärgere Dich Nicht"
 category: Embedded Systems
-description: "Der Brettspielklassiker als elektronisches Spielbrett mit leuchtenden Tasten und Joysticks."
+description: "The classic German board game as an electronic board with glowing buttons and joysticks."
 tags: [Embedded, Hardware, LEDs, C++]
 date: 2026-04-01
 splash_image: /assets/images/projects/mensch-aergere-dich-nicht.webp
@@ -11,12 +11,12 @@ github: https://github.com/Tristan-Bihler/Mensch_Aergere_Dich_Nicht
 
 <div class="travel-gallery">
   <figure>
-    <img src="{{ '/assets/images/projects/mensch-aergere-dich-nicht.webp' | relative_url }}" alt="Goldfarbenes Spielbrett mit leuchtenden Tasten und vier Joysticks">
-    <figcaption>Bei diesem Spielbrett sind die Felder leuchtende Tasten, und gewürfelt wird mit dem Joystick.</figcaption>
+    <img src="{{ '/assets/images/projects/mensch-aergere-dich-nicht.webp' | relative_url }}" alt="Gold game board with glowing buttons and four joysticks">
+    <figcaption>On this board the fields are glowing buttons, and you roll the dice with a joystick.</figcaption>
   </figure>
 </div>
 
 
-Ein Mikrocontroller steuert über 60 Tasten und kennt alle klassischen Regeln, vom Würfeln bis zum Rauswerfen.
+A microcontroller runs more than 60 buttons and knows all the classic rules.
 
-Dabei habe ich gelernt, viele LEDs gleichzeitig anzusteuern und ein komplettes Spiel auf einem Mikrocontroller umzusetzen.
+It taught me how to control many LEDs at once and how to run a whole game on a microcontroller.

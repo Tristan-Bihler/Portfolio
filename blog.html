@@ -23,7 +23,7 @@ permalink: /blog/
           <h2 class="card-title">{{ post.title }}</h2>
           <p class="card-excerpt">{{ post.excerpt | strip_html | truncate: 140 }}</p>
           <div class="card-footer-row">
-            <span class="card-date">{{ post.date | date: "%B %-d, %Y" }}</span>
+            <span class="card-date">{% if post.date_text %}{{ post.date_text }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %}</span>
             <span class="card-cta">Read →</span>
           </div>
         </div>
